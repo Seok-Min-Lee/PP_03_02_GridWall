@@ -328,7 +328,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c6bce444b87c414195e08d60c769759, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  spriteNumberMax: 25
+  spriteNumberMax: 50
   guage: {fileID: 1382807242}
 --- !u!1 &963194225
 GameObject:
