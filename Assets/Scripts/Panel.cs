@@ -12,6 +12,7 @@ public class Panel : MonoBehaviour
 
     public void OnClick()
     {
+        AudioManager.Instance.PlaySFX(Sound.Key.Click);
         Ctrl.Instance.OpenPopup(id);
     }
     public void Init(int id, Sprite sprite)

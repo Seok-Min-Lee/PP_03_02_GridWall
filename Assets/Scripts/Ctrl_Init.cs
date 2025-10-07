@@ -12,6 +12,13 @@ public class Ctrl_Init : MonoBehaviour
     {
         StartCoroutine(Cor());
 
+        AudioManager.Instance.Load(() =>
+        {
+            AudioManager.Instance.Init(volumeBGM: 1f, volumeSFX: 1f);
+        });
+
+        Debug.Log(TouchManager.Instance.Canvas == null);
+
         IEnumerator Cor()
         {
             List<Sprite> sprites = new List<Sprite>();

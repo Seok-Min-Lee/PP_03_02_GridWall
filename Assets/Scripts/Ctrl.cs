@@ -68,8 +68,4 @@ public class Ctrl : MonoBehaviour
         popup.Init(Statics.sprites[id]);
         popup.Open();
     }
-    public void ClosePopup()
-    {
-        popup.Close();
-    }
 }

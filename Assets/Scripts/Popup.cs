@@ -23,8 +23,10 @@ public class Popup : MonoBehaviour
     {
         gameObject.SetActive(true);
     }
-    public void Close()
+    public void OnClickClose()
     {
+        AudioManager.Instance.PlaySFX(Sound.Key.Click);
+
         gameObject.SetActive(false);
         Ctrl.Instance.CreateGridView();
     }
