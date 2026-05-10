@@ -3,7 +3,9 @@
 </br>
 국립중앙박물관의 기증관, 청계천박물관 등에서 활용되었습니다.
 
-![Mp4 Upload Test](Preview.gif)
+![Preview](Preview.gif)
+
+[레이아웃 생성 엔진(dll)](https://github.com/Seok-Min-Lee/PP_03_01_GridMakerCore)
 
 ## 활용 예시
 <ul>
